@@ -1,0 +1,36 @@
+# 环境变量（含真实密钥，绝不提交）
+.env
+server/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# TLS 自签证书/私钥（含私钥绝不提交；服务端首次启动会自动重新生成）
+certs/
+
+# 运行时产物：数据库和图片都由服务端自动创建
+database/*.db
+database/*.db-shm
+database/*.db-wal
+database/images/
+
+# 前端依赖（dist 是构建产物，为了让没装 Node 的机器也能直接跑，特意提交）
+client/web/node_modules/
+client/web/.vite/
+
+# 编辑器 / 本地工具 / 本机代理配置
+.idea/
+.vscode/
+.config/
+.claude/
+*.log
+!change.log
+nul
+# 课程/报告文档（docx）与 Word 临时锁文件，不进代码仓库
+*.docx
+~$*
+
+agent工具.txt
